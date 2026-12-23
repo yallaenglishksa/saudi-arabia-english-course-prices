@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "What English courses cost in Saudi Arabia: 303 published prices from 34 providers"
+type: dataset
+authors:
+  - name: "Yalla English"
+    website: "https://yallaenglish.sa/"
+date-released: 2026-12-23
+license: CC-BY-4.0
+url: "https://yallaenglish.sa/%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%A7%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86"
+keywords:
+  - "English course prices"
+  - "Saudi Arabia"
+  - "price per hour"
+  - "online English lessons"
+  - "اسعار كورسات انجليزي"
