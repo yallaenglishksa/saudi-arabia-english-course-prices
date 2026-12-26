@@ -1,10 +1,12 @@
 <div dir="rtl">
 
-# أسعار كورسات الإنجليزي في السعودية: بيانات مفتوحة من ٣٤ جهة
+# أسعار كورسات الإنجليزي في السعودية: بيانات مفتوحة من ٣٦ جهة
 
 في ديسمبر ٢٠٢٦ كانت ساعة الإنجليزي (٦٠ دقيقة) في السعودية، بحسب الجداول أدناه: **١٣٫٢٠ إلى ٢٧٩٫٨٤ ريالاً للحصة الفردية أونلاين** (وأحياناً أقل عند AmazingTalker)، و**١٫٦٦ إلى ٩٧٫٥٠ ريالاً للمجموعة أونلاين**، و**١٩٫١٧ إلى ١٢٠٫٧٥ ريالاً في معهد حضوري**.
 
-في هذا المستودع ٣٠٣ سعراً منشوراً من ٣٤ جهة، بين منصة ومعهد وأكاديمية. مع كل سعر رابط الصفحة التي قرأناه فيها يوم ٢٢ ديسمبر ٢٠٢٦، ومعه عدد الحصص ومدتها والضريبة والتجديد إذا ذكرتها الجهة.
+**هذه أسعار يوم ٢٢ ديسمبر ٢٠٢٦، ولن نحدّث هذا الملف بعد الآن.** أضفنا إليه MO fluency وLangoli بأسعار يوم ٢٤ ديسمبر ٢٠٢٦.
+
+في هذا المستودع ٣١٠ أسعار منشورة من ٣٦ جهة، بين منصة ومعهد وأكاديمية. مع كل سعر رابط الصفحة التي قرأناه فيها يوم ٢٢ ديسمبر ٢٠٢٦ (وصفحتا MO fluency وLangoli يوم ٢٤ ديسمبر)، ومعه عدد الحصص ومدتها والضريبة والتجديد إذا ذكرتها الجهة.
 
 **إفصاح:** جمع هذه البيانات فريق [يلا إنجلش](https://yallaenglish.sa/)، وهي إحدى الجهات في الجدول، وفيه جهات سعرها أقل من سعرنا.
 
@@ -19,6 +21,7 @@
 | [Preply (بريبلي)](https://preply.com/en/online/english-tutors?tl=ar&sort=price_lowest) | من ١١ للحصة، وسط القائمة ٤٥ | من ١٣٫٢٠، الوسط ٥٤٫٠٠ | فردي، كل معلم يحدد سعره | ٥٠ دقيقة | اشتراك يتجدد كل ٢٨ يوماً | تُضاف مع رسوم عند الدفع |
 | [italki (آيتاكي)](https://www.italki.com/en/teachers/english/for/arabic-speakers) | من ١٨٫٧٥ للحصة، وسط أول ٢٠ معلماً: ٥٨٫١٣ | من ١٨٫٧٥، الوسط ٥٨٫١٣ | فردي، كل معلم يحدد سعره | ٦٠ دقيقة | بالحصة، بدون تجديد | قد تُضاف مع رسوم |
 | [AmazingTalker](https://en.amazingtalker.com/en/tutors/english) | من ٢١ للحصة، وأحياناً ٧، وسط أول ٢٠ معلماً: من ٤٠ إلى ٥٠٫٥٠ | من ٢٥٫٢٠، الوسط من ٤٨٫٠٠ إلى ٦٠٫٦٠ | فردي، كل معلم يحدد سعره | ٥٠ دقيقة | بالحصة، بدون تجديد | غير مذكورة، وقد تُضاف رسوم خدمة |
+| [MO fluency](https://m-oacademy.com/packages) | ٦٩٩ بالشهر (الأساسية)، ٩٩٩ بالشهر (المكثفة)، الأساسية ٣ شهور: ١٬٨٦٠، و٦ شهور: ٣٬٠٩٦ | ٣٢٫٧٧، المكثفة ٣١٫٢٢، الأساسية ٣ شهور: ٢٩٫٠٦، و٦ شهور: ٢٤٫١٩ | فردي، والمعلم لا يتكلم العربية | ٣٢ حصة بالشهر × ٤٠ دقيقة، والمكثفة ٤٨ حصة | من الأحد إلى الأربعاء بين ٤ العصر و٩ الليل، شهر أو ٣ أو ٦ شهور | لا تُضاف ضريبة حالياً |
 | يلا إنجلش | ٣٢٩ بالشهر (الأساسية)، ٦٤٩ بالشهر (المميزة)، ٣ شهور: ٨٩٧ أو ١٬٧٩٧ | ٣٩٫٤٨، المميزة ٣٨٫٩٤، ٣ شهور: ٣٥٫٨٨ أو ٣٥٫٩٤ | فردي، نفس المعلم | ٢٠ حصة بالشهر × ٢٥ دقيقة، والمميزة ٥٠ دقيقة | شهر بشهر، لا يتجدد تلقائياً. كل باقة شهرية صالحة ٦٠ يوماً | السعر نهائي |
 | [مدربي (Modarby)](https://www.modarby.com/ar/%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D9%86-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A) | من ٤٠ للساعة | من ٤٠٫٠٠ | فردي | ٦٠ دقيقة | بدون التزام شهري | غير مذكورة |
 | [Engoo](https://engoo.com/plans) | ٤٧٦٫٢٥ بالشهر، ٢٬٨٥٧٫٥٠\* للسنة مقدّماً | ٥٧٫١٥، السنة: ٢٨٫٥٨ | فردي | ٢٠ حصة بالشهر × ٢٥ دقيقة | الشهري يتجدد تلقائياً، والسنوي لا يتجدد | غير مذكورة، وشروطهم تقول إنها عليك |
@@ -73,6 +76,7 @@
 | الجهة | الباقة والسعر بالريال | سعر الساعة (٦٠ دقيقة) | النوع | الحصص والمدة | الالتزام والتجديد | الضريبة |
 |---|---|---|---|---|---|---|
 | [دايركت انجلش (أونلاين)](https://training.alkhaleej.com.sa/franchises/direct-english) | ١٬٥٧٣٫٢٠ للمستوى التأسيسي | ٣٩٫٣٣ | فردي أم مجموعة؟ غير مذكور | ٤٠ ساعة | غير مذكور | شاملة |
+| [Langoli](https://langoli.com/ar/mudarris-ingilizi-online-saudia) | من ١١ إلى ٤٥ للحصة، والأكثر شيوعاً ٢٦ حسب صفحتهم | من ١١٫٠٠ للحصة، ومدة حصة الكبار غير مذكورة في صفحة السعر | فردي أونلاين، ٦ معلمين بسعر منشور | بالحصة | غير مذكور | غير مذكورة |
 | [أكاديمية ويلا](https://wellainternational.com/ar/packages/) | ٩٧\* بالشهر | ١٢٫١٣ للحصة، ومدتها غير منشورة | مجموعة من ٥ إلى ١٠، أونلاين | ٨ حصص | شهر | غير مذكورة |
 | [أكاديمية ويلا](https://wellainternational.com/ar/adults-courses/) | ٢٣٩\* بالشهر، و٢٦٩ في صفحة الباقات | ٢٩٫٨٨ للحصة، ومدتها غير منشورة | فردي أونلاين | ٨ حصص | شهر | غير مذكورة |
 | [معاهد البسام](https://bassamgroup.com/product/%d8%aa%d9%86%d9%85%d9%8a%d8%a9-%d9%85%d9%87%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d8%a9-%d9%85%d8%b3%d8%aa%d9%88%d9%89-%d8%a3/) | ٥٠٠ للدورة | لا يمكن حسابه | مجموعة مباشرة أونلاين | الساعات غير مذكورة | شهر | غير مذكورة |
@@ -88,7 +92,7 @@
 
 ## المنهجية وحدودها
 
-- كل سعر مقروء من صفحة رسمية لصاحبه يوم ٢٢ ديسمبر ٢٠٢٦. الأسعار تتغير، فتأكد من صفحة الجهة قبل أن تدفع.
+- كل سعر مقروء من صفحة رسمية لصاحبه يوم ٢٢ ديسمبر ٢٠٢٦، إلا MO fluency وLangoli يوم ٢٤ ديسمبر. الأسعار تتغير، فتأكد من صفحة الجهة قبل أن تدفع.
 - الأسعار المنشورة بالدولار محسوبة بسعر ٣٫٧٥ ريال للدولار.
 - لم نوحّد الضريبة: بعض الجهات تكتب السعر شاملاً ضريبة القيمة المضافة، وبعضها لا يذكرها. راجع عمود الضريبة قبل أن تقارن.
 - ساعة المجموعة لا تُقارن بساعة فردية، ولذلك فصلنا الجداول.
@@ -123,9 +127,11 @@
 
 ---
 
-# What English courses cost in Saudi Arabia: open price data from 34 providers
+# What English courses cost in Saudi Arabia: open price data from 36 providers
 
-303 published prices for English courses that people in Saudi Arabia can take, from 34 platforms, institutes and academies. Each price comes with the page it was read on, 22 December 2026, and with the number and length of the lessons, VAT and renewal where the provider states them.
+**These are the prices of 22 December 2026, and this file is no longer updated.** MO fluency and Langoli were added with their prices of 24 December 2026.
+
+310 published prices for English courses that people in Saudi Arabia can take, from 36 platforms, institutes and academies. Each price comes with the page it was read on, 22 December 2026 (24 December for MO fluency and Langoli), and with the number and length of the lessons, VAT and renewal where the provider states them.
 
 **Disclosure:** compiled by [Yalla English](https://yallaenglish.sa/), which is one of the providers in the tables. Some providers cost less than we do.
 
@@ -138,6 +144,8 @@ A selection, cheapest hour first in each table. Prices in dollars are converted 
 | [Preply](https://preply.com/en/online/english-tutors?tl=ar&sort=price_lowest) | Lowest price: English tutor who also speaks Arabic, one 50-minute lesson | 11 | 1 x 50 | 13.20 | not included |
 | [italki](https://www.italki.com/en/teachers/english/for/arabic-speakers) | Price range italki gives for English teachers who speak Arabic (from) | 18.75 | 1 x 60 | 18.75 | not included |
 | [AmazingTalker](https://en.amazingtalker.com/en/tutors/english) | Lowest price that was there in every opening: a tutor among the first 20 English tutors, one 50-minute lesson | 21 | 1 x 50 | 25.20 | not stated |
+| [MO fluency](https://m-oacademy.com/packages) | Intensive, 12 lessons a week, 1 month; the teachers do not speak Arabic | 999 | 48 x 40 | 31.22 | no VAT added at present |
+| [MO fluency](https://m-oacademy.com/packages) | Basic, 8 lessons a week, 1 month; the teachers do not speak Arabic | 699 | 32 x 40 | 32.77 | no VAT added at present |
 | [Yalla English](https://yallaenglish.sa/pricing) | Premium, 5 lessons a week, month to month | 649 | 20 x 50 | 38.94 | not named, price stated as final |
 | [Yalla English](https://yallaenglish.sa/pricing) | Basic, 5 lessons a week, month to month | 329 | 20 x 25 | 39.48 | not named, price stated as final |
 | [Modarby](https://www.modarby.com/ar/%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D9%86-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A) | Private online lesson with an English teacher (from) | 40 | 1 x 60 | 40.00 | not stated |
@@ -152,7 +160,7 @@ A selection, cheapest hour first in each table. Prices in dollars are converted 
 | [Fluentia Academy](https://fluentia.academy/prices) | One-to-one plan | 2070 | 8 one-to-one plus 4 practice sessions a month; minutes: 60 or more; practice 30 or more | 207.00 | not named, price stated as final |
 | [EnglishScore Tutors (British Council)](https://tutorsapp.englishscore.com/checkout?p=myt-es-extra-10&curr=USD&stage=step2&x=1) | Adults: 3 sessions, normal price | 337.5 | 3 x 30 | 225.00 | included |
 
-Paying ahead changes the order: Cambly for 12 months comes to 26.09 SAR an hour (price on 22 December 2026), Engoo for 12 months to 28.58, and Yalla English for 3 months to 35.88.
+Paying ahead changes the order: MO fluency for 6 months comes to 24.19 SAR an hour (price on 24 December 2026), Cambly for 12 months comes to 26.09 SAR an hour (price on 22 December 2026), Engoo for 12 months to 28.58, and Yalla English for 3 months to 35.88.
 
 ## Live group classes online
 
